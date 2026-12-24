@@ -22,10 +22,10 @@ ensureSpinTables();
 // ======================================================
 
 const allowedOrigins = [
-    "https://vaibhavtur.github.io",
-    "http://localhost:5173",
-    "http://localhost:5174",
-    "http://localhost:5175"
+    "https://vaibhavtur.github.io/orgos-vendor/",
+    "https://vaibhavtur.github.io/orgos-admin/",
+    "https://vaibhavtur.github.io/orgos-user/",
+
 ];
 
 app.use(
