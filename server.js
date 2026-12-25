@@ -22,7 +22,7 @@ ensureSpinTables();
 // ======================================================
 
 const allowedOrigins = [
-    "https://vaibhavtur.github.io/orgos-vendor/",
+    "https://vaibhavtur.github.io/orgos-vendors/",
     "https://vaibhavtur.github.io/orgos-admin/",
     "https://vaibhavtur.github.io/orgos-user/",
 
